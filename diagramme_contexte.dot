@@ -1,0 +1,22 @@
+digraph Contexte {
+  graph [rankdir=LR, bgcolor="white", pad="0.2", nodesep="0.42", ranksep="0.95", fontname="DejaVu Sans", fontsize=14, label="Contexte du système CAR-HMS", labelloc=t];
+  node [fontname="DejaVu Sans", fontsize=11, style=filled, color="#CBD5E1", fillcolor="#F8FAFC", penwidth=1.3];
+  edge [fontname="DejaVu Sans", fontsize=9, color="#475569", arrowsize=.7];
+  visiteur [label="Visiteur", shape=ellipse];
+  randonneur [label="Randonneur", shape=ellipse];
+  organisateur [label="Organisateur\nde randonnée", shape=ellipse];
+  admin [label="Administrateur", shape=ellipse];
+  {rank=same; visiteur; randonneur; organisateur; admin;}
+  systeme [label="CAR-HMS\nSystème de gestion des\nrandonnées du Club Cairn", shape=box, style="rounded,filled", fillcolor="#DBEAFE", color="#1D4ED8", fontsize=15, width=3.1, height=1.2];
+  ccn [label="Données de sentiers\npubliées par la CCN", shape=box, fillcolor="#F1F5F9"];
+  meteo [label="Service externe\nde météo", shape=box, fillcolor="#F1F5F9"];
+  mail [label="Service d'envoi\nde courriels *", shape=box, fillcolor="#F1F5F9"];
+  {rank=same; ccn; meteo; mail;}
+  visiteur -> systeme [label="Consulter; s'enregistrer"];
+  randonneur -> systeme [label="Profil; s'inscrire; annuler"];
+  organisateur -> systeme [label="Créer / annuler randonnée"];
+  admin -> systeme [label="Comptes; rôles; rapports"];
+  systeme -> ccn [label="Lire / actualiser sentiers", dir=both];
+  systeme -> meteo [label="Obtenir prévisions", dir=both];
+  systeme -> mail [label="Envoyer avis et rappels"];
+}
