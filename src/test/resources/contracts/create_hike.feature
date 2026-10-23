@@ -8,6 +8,19 @@ Fonctionnalité: Créer une randonnée
     Alors la randonnée obtient un identifiant unique
     Et son statut initial est "ouverte"
     Et l'identifiant de l'organisateur créateur est conservé
+    Et la transition vers "ouverte" est attribuée à cet organisateur
+
+  Scénario: Niveau d'organisateur insuffisant
+    Soit un organisateur dont la certification est valide à la date prévue
+    Et un sentier dont la difficulté dépasse son niveau d'organisateur
+    Quand l'organisateur soumet une création de randonnée sur ce sentier
+    Alors aucune randonnée n'est créée
+
+  Scénario: Randonnée interdite sur le sentier
+    Soit un organisateur certifié de niveau suffisant
+    Et un sentier CCN sur lequel la randonnée n'est pas permise
+    Quand l'organisateur soumet une création de randonnée sur ce sentier
+    Alors aucune randonnée n'est créée
 
   Scénario: Certification expirée avant la randonnée
     Soit une certification d'organisateur expirant avant le début de la randonnée

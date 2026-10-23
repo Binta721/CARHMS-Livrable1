@@ -20,7 +20,7 @@
 
 ## Statut des livrables
 
-- Les interfaces Kotlin sont syntaxiquement compilables et n'ont volontairement **pas d'implémentation**.
+- Les interfaces Kotlin n'ont volontairement **pas d'implémentation**; leur compilation reste à vérifier dans le projet de l'équipe.
 - Les scénarios Cucumber sont **des contrats initiaux**, sans définitions d'étapes. Ils ne constituent pas des tests exécutables tant que le reste de l'application et les liaisons Cucumber ne sont pas fournis.
-- Les hypothèses H02, H03, H04 et H05 motivent des scénarios distincts dans les fichiers `.feature`; elles doivent être validées avec l'équipe/enseignant.
+- Les [hypothèses H02, H03, H04 et H05](HYPOTHESES_CONTRATS.md) motivent des scénarios distincts dans les fichiers `.feature`; elles doivent être validées avec l'équipe/enseignant.
 - Selon le document, chaque DTO de la requête se trouve dans `application.dtos.queries`; le fichier `Results.kt` définit uniquement les réponses.

@@ -8,10 +8,11 @@
 - `src/test/resources/contracts/` : **11 fichiers `.feature`** (un par fonction de commande, y compris les 3 fonctions de `UpdateHiker`).
 - `diagramme_contexte.dot` : source Graphviz modifiable du diagramme du rapport.
 - `TRACABILITE_CONTRATS.md` : correspondance des 11 commandes, interfaces et contrats.
+- `HYPOTHESES_CONTRATS.md` : décisions de modélisation utilisées par les contrats.
 
 ## Attention — avant la remise
 
-Ce dépôt est un **squelette de contrats**, pas une application fonctionnelle. Les interfaces n'ont pas d'implémentation et les fonctionnalités Cucumber n'ont pas de définitions d'étapes; elles ne peuvent donc pas encore être exécutées comme tests. Intégrer ces fichiers dans le projet Kotlin/Spring Boot de l'équipe et **vérifier les hypothèses H01–H13** du rapport. Respecter les conventions de paquetages exigées par votre dépôt GitHub, si elles diffèrent de cet exemple.
+Ce dépôt est un **squelette de contrats**, pas une application fonctionnelle. Les interfaces n'ont pas d'implémentation et les fonctionnalités Cucumber n'ont pas de définitions d'étapes; elles ne peuvent donc pas encore être exécutées comme tests. Intégrer ces fichiers dans le projet Kotlin/Spring Boot de l'équipe et vérifier les [hypothèses des contrats](HYPOTHESES_CONTRATS.md). Vérifier également que les sept sous-domaines correspondent à ceux du rapport de l'équipe, absent de ce dépôt.
 
 Les requêtes de l'API utilisent des `String` pour certains statuts/niveaux, à remplacer si utile par des objets valeur / énumérations validés dans le domaine.
 
@@ -26,4 +27,4 @@ Le cas `BrowseHikes` est techniquement une lecture mais est conservé comme inte
 
 ## Validation préalable
 
-Les 9 interfaces ont été compilées avec `kotlinc` sans erreur. Chaque commande est couverte par un `.feature`. La validité sémantique des scénarios et les décisions de modélisation restent à vérifier avec les responsables du projet.
+Chaque commande est associée à un `.feature` dans la table de traçabilité. Ce dépôt ne contient pas de configuration de compilation ni d'exécution Cucumber. La compilation Kotlin et l'exécution des scénarios doivent être vérifiées dans le projet de l'équipe; une vérification de structure ne remplace pas ces contrôles.

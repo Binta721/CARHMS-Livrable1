@@ -23,6 +23,7 @@ data class RegisterHikerQuery(
     val emergencyContactName: String,
     val emergencyContactPhone: String,
     val skillLevel: String,
+    // Pour un mineur, cette acceptation est celle du tuteur nommé ci-dessous.
     val liabilityWaiverAccepted: Boolean,
     val legalGuardianName: String? = null,
 )

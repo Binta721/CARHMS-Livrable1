@@ -8,6 +8,14 @@ Fonctionnalité: Annuler une randonnée
     Alors la randonnée devient "annulée"
     Et les deux inscriptions deviennent "annulées"
     Et les deux randonneurs sont avisés avec le motif
+    Et la transition vers "annulée" est attribuée à l'organisateur
+
+  Scénario: Refus lorsque la randonnée a commencé
+    Soit l'organisateur responsable authentifié
+    Et sa randonnée dont l'heure de début est atteinte
+    Quand l'organisateur demande son annulation avec un motif
+    Alors la commande est refusée
+    Et le statut de la randonnée et les inscriptions sont inchangés
 
   Scénario: Un administrateur peut annuler une randonnée
     Soit un administrateur authentifié
