@@ -13,4 +13,3 @@ Les identifiants des acteurs proviennent du contexte authentifié; les commandes
 
 La fermeture à l'échéance est idempotente. L'utilisation d'un code d'invitation valide et non utilisé est une précondition du scénario nominal; le processus d'émission des invitations reste hors portée.
 
-Le rapport de l'équipe n'est pas présent dans ce dépôt : la correspondance de ses sous-domaines avec les sept paquetages `domain` reste à vérifier.
