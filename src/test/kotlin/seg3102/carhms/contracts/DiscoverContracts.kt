@@ -10,7 +10,7 @@ object DiscoverContracts {
     @JvmStatic
     fun main(args: Array<String>) {
         val request = LauncherDiscoveryRequestBuilder.request()
-            .selectors(selectClass(ContractsTest::class.java))
+            .selectors(selectClass(args.firstOrNull()?.let { Class.forName(it) } ?: ContractsTest::class.java))
             .filters(EngineFilter.includeEngines("junit-platform-suite"))
             .build()
         val plan = LauncherFactory.create().discover(request)

@@ -4,6 +4,8 @@
 .kotlin/
 build/
 out/
+# Sorties générées par l'IDE; les fichiers déjà suivis restent suivis.
+/bin/
 
 # IDE et fichiers locaux
 .idea/
