@@ -1,0 +1,23 @@
+# Gradle / Kotlin
+.gradle/
+.gradle-user-home/
+.kotlin/
+build/
+out/
+
+# IDE et fichiers locaux
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+
+# Le wrapper (y compris son JAR) doit rester versionné.
+!gradle/wrapper/gradle-wrapper.jar

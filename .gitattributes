@@ -1,0 +1,3 @@
+# Préserver les scripts du wrapper sur Windows et dans GitHub Actions (Linux).
+gradlew text eol=lf
+gradlew.bat text eol=crlf
